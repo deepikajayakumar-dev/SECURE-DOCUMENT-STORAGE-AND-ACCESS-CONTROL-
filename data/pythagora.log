@@ -1,0 +1,70 @@
+2025-10-22T13:18:37.361Z INFO SharedStateManager initialized
+2025-10-22T13:18:37.363Z INFO Is remote: false
+2025-10-22T13:18:37.364Z INFO Starting Local. Installation path: undefined
+2025-10-22T13:18:37.366Z INFO [MainProvider] Creating new MainProvider instance...
+2025-10-22T13:18:37.369Z INFO Installation path exists: c:\Users\DEEPIKA\OneDrive\Desktop\app block\__pycache__
+2025-10-22T13:18:37.370Z INFO Initializing database with URL: file:C:\Users\DEEPIKA\AppData\Local\Temp\pythagora-temp\pythagora.db
+2025-10-22T13:18:37.378Z INFO Database file exists, skipping prisma generate/push for faster startup
+2025-10-22T13:18:37.379Z INFO Database initialized successfully
+2025-10-22T13:18:37.379Z INFO [Migration] Checking for database migration...
+2025-10-22T13:18:37.832Z INFO [Migration] No migration needed
+2025-10-22T13:18:43.842Z INFO Closing entire Pythagora extension...
+2025-10-22T13:18:43.846Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+    at new MR (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:116391)
+    at U4.U (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:121001)
+    at Proxy.s.<computed>.n.charCodeAt.s.<computed> (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:118495)
+    at iy.g (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:114:41101)
+    at iy.executeCommand (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:114:40605)
+    at Object.executeCommand (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:201:105071)
+    at closeEntirePythagoraExtension (c:\Users\DEEPIKA\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.23\out\extension.js:390:31)
+    at Object.deactivate (c:\Users\DEEPIKA\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.23\out\extension.js:295:15)
+    at SZ.eb (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:11797)
+    at file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9947
+    at Array.map (<anonymous>)
+    at SZ.$ (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9935)
+    at SZ.terminate (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:10178)
+    at H3.terminate (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+    at Ss (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:10409)
+    at MessagePortMain.<anonymous> (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6948)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+Extra context: {
+  "message": "Canceled"
+}
+2025-10-22T13:19:02.621Z INFO SharedStateManager initialized
+2025-10-22T13:19:02.622Z INFO Is remote: false
+2025-10-22T13:19:02.623Z INFO Starting Local. Installation path: undefined
+2025-10-22T13:19:02.623Z INFO [MainProvider] Creating new MainProvider instance...
+2025-10-22T13:19:02.625Z INFO Installation path exists: c:\Users\DEEPIKA\OneDrive\Desktop\app block\__pycache__
+2025-10-22T13:19:02.626Z INFO Initializing database with URL: file:C:\Users\DEEPIKA\AppData\Local\Temp\pythagora-temp\pythagora.db
+2025-10-22T13:19:02.631Z INFO Database file exists, skipping prisma generate/push for faster startup
+2025-10-22T13:19:02.632Z INFO Database initialized successfully
+2025-10-22T13:19:02.632Z INFO [Migration] Checking for database migration...
+2025-10-22T13:19:02.700Z INFO [Migration] No migration needed
+2025-10-22T13:19:49.697Z INFO Closing entire Pythagora extension...
+2025-10-22T13:19:49.702Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+    at new MR (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:116391)
+    at U4.U (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:121001)
+    at Proxy.s.<computed>.n.charCodeAt.s.<computed> (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:118495)
+    at iy.g (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:114:41101)
+    at iy.executeCommand (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:114:40605)
+    at Object.executeCommand (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:201:105071)
+    at closeEntirePythagoraExtension (c:\Users\DEEPIKA\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.23\out\extension.js:390:31)
+    at Object.deactivate (c:\Users\DEEPIKA\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.5.23\out\extension.js:295:15)
+    at SZ.eb (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:11797)
+    at file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9947
+    at Array.map (<anonymous>)
+    at SZ.$ (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:9935)
+    at SZ.terminate (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:118:10178)
+    at H3.terminate (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:914)
+    at Ss (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:10409)
+    at MessagePortMain.<anonymous> (file:///c:/Users/DEEPIKA/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:393:6948)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+Extra context: {
+  "message": "Canceled"
+}
