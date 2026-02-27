@@ -7,8 +7,8 @@ from Crypto.Random import get_random_bytes
 from base64 import b64encode, b64decode
 
 #  Pinata API credentials
-PINATA_API_KEY = "b11191aa45e01c5b1321"
-PINATA_SECRET_API_KEY = "c3e709e2e60b15fc16ec41a7dba1a0fef8dcbfa2d2f28d04c94cbfc32ab51f0a"
+PINATA_API_KEY = ""
+PINATA_SECRET_API_KEY = ""
 
 PINATA_BASE_URL = "https://api.pinata.cloud/pinning/pinFileToIPFS"
 PINATA_GATEWAY = "https://gateway.pinata.cloud/ipfs/"
